@@ -3,17 +3,6 @@
 Aplicação para documentar requisitos: histórias de usuário com cenários BDD (Dado/Quando/Então),
 registro e decisão de sugestões de IA, exportação `.feature` e resumo do projeto.
 
-_Projeto da disciplina Programação de Sistemas II (2026/2)_
-
-
-## Integrantes do Grupo
-
-* **José Augusto Serra Mota** - RA: 10750142
-* **Pedro Henrique da Silva Araujo** - RA: 10442579
-* **Pedro Henrique Germano Kihara** - RA: 10737627
-
-
-
 ## Estrutura
 ```
 backend/   API REST (Spring Boot 3, Spring Data JPA, PostgreSQL, Bean Validation)
